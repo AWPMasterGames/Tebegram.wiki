@@ -1,1 +1,1 @@
-Welcome to Tebegram project!!! ![](https://tenor.com/ru/view/among-us-sus-sussy-yellow-throwing-it-back-gif-23169935)
+Welcome to Tebegram project!!! ![1](https://tenor.com/ru/view/among-us-sus-sussy-yellow-throwing-it-back-gif-23169935)
