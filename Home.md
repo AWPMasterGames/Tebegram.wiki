@@ -7,7 +7,7 @@
 копированием папки, без базы данных и внешних сервисов. Функционирует в изолированной
 сети без доступа в интернет.
 
-Текущая версия: 2.0.1. [Загрузить установщик](https://github.com/AWPMasterGames/Tebegram/releases/latest)
+Текущая версия: 2.0.2. [Загрузить установщик](https://github.com/AWPMasterGames/Tebegram/releases/latest)
 
 ## Разделы
 
